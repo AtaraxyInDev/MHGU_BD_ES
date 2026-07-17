@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Sort By Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ordenar por"
+            android:textStyle="bold"
+            android:textColor="@color/text_color"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinner_sort"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- General Filters Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Filtros Generales"
+            android:textStyle="bold"
+            android:textColor="@color/text_color"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Element Filter -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Elemento / Estado"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinner_element"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Slots Filter -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ranuras Mínimas"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinner_slots"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Melee Section (Sharpness) -->
+        <LinearLayout
+            android:id="@+id/layout_melee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Filtros Cuerpo a Cuerpo"
+                android:textStyle="bold"
+                android:textColor="@color/text_color"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Afilado Mínimo"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <Spinner
+                android:id="@+id/spinner_sharpness"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="16dp" />
+        </LinearLayout>
+
+        <!-- Bow Section -->
+        <LinearLayout
+            android:id="@+id/layout_bow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Filtros de Arco"
+                android:textStyle="bold"
+                android:textColor="@color/text_color"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Coating filter -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Revestimiento Requerido"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <Spinner
+                android:id="@+id/spinner_coatings"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Charge Shot Types -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tipos de Disparo (cualquier nivel)"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                android:id="@+id/layout_charge_shots"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+
+        <!-- Bowgun Section -->
+        <LinearLayout
+            android:id="@+id/layout_bowgun"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Filtros de Ballesta"
+                android:textStyle="bold"
+                android:textColor="@color/text_color"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Recoil -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Retroceso Máximo"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <Spinner
+                android:id="@+id/spinner_recoil"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Reload Speed -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recarga Mínima"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <Spinner
+                android:id="@+id/spinner_reload"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- LBG: Rapid Fire ammo types -->
+            <TextView
+                android:id="@+id/label_rapid_fire"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Disparo Rápido (B. Ligera)"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/layout_rapid_fire"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone" />
+
+            <!-- HBG: Siege (crouching fire) ammo types -->
+            <TextView
+                android:id="@+id/label_siege_ammo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Disparo Agachado (B. Pesada)"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/layout_siege_ammo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/filter_final"
+        app:showAsAction="never"
+        android:title="@string/filter_final_option"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/show_effective_damage"
+        app:showAsAction="never"
+        android:title="Mostrar daño real"
+        android:checkable="true"/>
+    <item
+        android:id="@+id/filter_advanced"
+        app:showAsAction="never"
+        android:title="Filtro avanzado"/>
+</menu>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors -->
+    <color name="primary_color">#1e2b47</color>
+    <color name="dark_primary_color">#0f1726</color>
+    <color name="accent_color">#ff8f59</color>
+    <color name="light_primary_color">#2d3d5f</color>
+    <color name="light_accent_color">#3d3757</color>
+    <color name="text_primary_color">#e0e0e0</color>
+    <color name="text_primary_unselected_color">#888892</color>
+
+    <color name="text_color_secondary">#a0a0a0</color>
+    <color name="text_color_unavailable">#555555</color>
+    <color name="text_color_focused">#ffffff</color>
+
+    <color name="header_background_color">#242424</color>
+    <color name="divider_color">#26ffffff</color>
+    <color name="subheading_color">#282830</color>
+
+    <color name="list_background">#1e1e1e</color>
+    <color name="list_text">#e0e0e0</color>
+
+    <color name="text_color">#e0e0e0</color>
+    <color name="background_color">#121212</color>
+    <color name="background_title_color">#1e1e1e</color>
+    <color name="background_color_selected">#2c2c3a</color>
+
+    <!-- Clickable states -->
+    <color name="transparent">#00FFFFFF</color>
+    <color name="transparentlight">#20ffffff</color>
+    <color name="transparentDark">#80000000</color>
+
+    <color name="navigationSelectedColor">#20ffffff</color>
+    <color name="navigationDividerColor">#2d2d2d</color>
+
+    <!-- Styling for weapon detail -->
+    <color name="weapon_property_color">#b0b0b0</color>
+    <color name="weapon_header_property_color">#b0b0b0</color>
+</resources>
